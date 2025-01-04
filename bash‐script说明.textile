@@ -8,8 +8,11 @@ Welcome to the bash-script wiki!
 3、执行一键脚本
 4、等待正常拉取安装依赖
 5、脚本执行检测程序后会提示选择使用系统环境，Debian（ubuntu）或Armbian
-6、系统提示使用工具选项，使用 finalshell 或 Mobaxterm 这两款ssh工具的必须选择选项1。
-   如果使用serverbox这类应用（主要针对Mac Os或iPhone、iPad用户）需选择选项2。
+6、系统提示使用工具选项
+   场景1:如果是新的Debian或Armbian系统，ssh工具主要在macOS等苹果生态上使用建议选【2】
+   场景2:只是在win上使用ssh工具且Linux系统Finalshell 或 Mobaxterm 可以直接【1】。
+   * 如果选择【2】也会兼容Finalshell 或 Mobaxterm等win平台工具，如显示异常重新执行脚本并参考问题解决1的提示来处理
+   * 如果选择【1】在某些ssh应用上例如servebox会无系统信息显示
 7、正常拉去安装后重新进入ssh即可显示系统信息，或直接执行run-parts /etc/update-motd.d进行刷新
 
 问题解决：
