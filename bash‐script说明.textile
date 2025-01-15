@@ -10,7 +10,7 @@ Welcome to the bash-script wiki!
 5、等待正常拉取安装依赖
 6、脚本执行检测程序后会提示选择使用系统环境，Debian（ubuntu）或Armbian
 7、选择debian 后可选系统信息展示sing-box信息或基础系统信息
-8、工具选择选项主要是为了解决终端中信息显示异常的选择，具体看问题解决。新安装的debian系统和finallshell可尝试直接选【其他工具(ServerBox 等)】。
+8、工具选择选项主要是为了解决终端中信息显示异常的选择，具体看问题解决。新安装的debian系统和finallshell可尝试直接选【其他工具(ServerBox 等)】。有好的建议解决可直接提交pr或issue
 9、正常安装后重新进入ssh即可显示系统信息
 补充：
 1、不想使用脚本，重新执行一键脚本命令选择删除
